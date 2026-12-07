@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaipravin K — Generative AI Engineer</title>
+<meta name="description" content="Generative AI Engineer with 3+ years building LLM applications, RAG systems and agentic AI workflows for healthcare and banking enterprises. Delivered 2 production AI platforms on GPT-4, Claude, Azure OpenAI and AWS Bedrock using LangChain, LangGraph and LlamaIndex.">
+<meta name="author" content="Jaipravin K">
+<meta name="keywords" content="Generative AI Engineer, AI Engineer, LLM, RAG, AI Agents, LangChain, LangGraph, LlamaIndex, Chennai">
+<!-- Open Graph (LinkedIn sharing) -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Jaipravin K — Generative AI Engineer">
+<meta property="og:description" content="I build LLM systems people can rely on: RAG, AI agents and the evaluation that keeps them accurate. 3+ years delivering GenAI platforms for healthcare and banking.">
+<meta property="og:site_name" content="Jaipravin K">
+<meta property="profile:first_name" content="Jaipravin">
+<meta property="profile:last_name" content="K">
+<!-- TODO: once the site has its final public URL, add:
+     <meta property="og:url" content="https://YOUR-URL/">
+     <meta property="og:image" content="https://YOUR-URL/og-image.png">  (1200x630) -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jaipravin K — Generative AI Engineer">
+<meta name="twitter:description" content="I build LLM systems people can rely on: RAG, AI agents and the evaluation that keeps them accurate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, engineer-to-recruiter; facts only, lots of air.
+   IDEA: a retrieval pipeline — documents flow in, validated answers come out.
+   PICTURE: hero pipeline graphic of documents flowing through to an answer; RAG diagram in the Healthcare card.
+   COLOUR and TYPE: deep navy ground, slate support, one teal accent. Inter throughout.
+   LAYOUT: sticky nav, hero, three stat cards, then single-column sections up to 1100px. */
+:root{color-scheme:dark;--bg:#0a1324;--bg2:#0f1b31;--card:#122039;--line:#1f3152;--ink:#e6edf7;--mute:#9db0c9;--ac:#2dd4bf;--ac2:#14b8a6;--acSoft:rgba(45,212,191,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--ac)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,18px)}
+section{padding:clamp(56px,8vw,96px) 0}
+section+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 28px;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:19px;line-height:1.3;margin:0}
+p{margin:0 0 14px;max-width:70ch}
+.mute{color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(10,19,36,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{font-weight:800;color:var(--ink);text-decoration:none;font-size:18px;letter-spacing:-.01em;flex:none}
+.brand span{color:var(--ac)}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;color:var(--mute);text-decoration:none;font-size:14px;font-weight:500;padding:10px 10px;border-radius:8px}
+.links a:hover,.links a.on{color:var(--ink);background:var(--acSoft)}
+.menu{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;width:44px;height:44px;font-size:20px;cursor:pointer}
+@media(max-width:820px){
+  .menu{display:block}
+  .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);border-bottom:1px solid var(--line);padding:8px max(5vw,18px) 14px}
+  .links.open{display:flex}
+  .links a{padding:12px}
+}
+
+/* hero */
+.hero{padding:clamp(48px,8vw,100px) 0 clamp(48px,7vw,84px);background:radial-gradient(900px 480px at 85% 10%,rgba(45,212,191,.13),transparent 60%),radial-gradient(700px 400px at 0% 100%,rgba(56,120,220,.12),transparent 60%)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.avatar{width:72px;height:72px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:24px;color:#04201c;background:linear-gradient(135deg,#5eead4,#2dd4bf 55%,#0d9488);overflow:hidden;border:2px solid rgba(255,255,255,.12)}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.loc{font-size:14px;color:var(--mute);line-height:1.4}
+h1{font-size:clamp(40px,6.4vw,68px);line-height:1.02;letter-spacing:-.035em;margin:0 0 10px;font-weight:800}
+.role{font-size:clamp(17px,2vw,21px);color:var(--ac);font-weight:600;margin:0 0 20px}
+.tag{font-size:clamp(18px,2.1vw,22px);line-height:1.45;color:var(--ink);max-width:34ch;margin:0 0 30px;opacity:.92}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:1px solid transparent;font-family:inherit;transition:background .2s,border-color .2s,transform .2s}
+.btn.pri{background:var(--ac);color:#04201c}
+.btn.pri:hover{background:#5eead4}
+.btn.sec{background:transparent;color:var(--ink);border-color:#2b4268}
+.btn.sec:hover{border-color:var(--ac)}
+.icon{width:48px;height:48px;display:inline-grid;place-items:center;border-radius:10px;border:1px solid #2b4268;color:var(--ink)}
+.icon:hover{border-color:var(--ac);color:var(--ac)}
+.icon svg,.btn svg{width:20px;height:20px;fill:currentColor}
+.flow{background:linear-gradient(160deg,#12213d,#0d182c);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.flow svg{width:100%;height:auto;display:block}
+.flow .cap{font-size:13px;color:var(--mute);margin:10px 2px 0}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.flow{max-width:520px}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
+.stat b{display:block;font-size:clamp(40px,5vw,56px);line-height:1;font-weight:800;color:var(--ac);letter-spacing:-.03em;margin-bottom:12px}
+.stat span{color:var(--mute);font-size:15px}
+@media(max-width:720px){.stats{grid-template-columns:minmax(0,1fr)}}
+
+/* experience */
+.tl{position:relative;padding-left:30px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--ac),var(--line))}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-30px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--ac)}
+.jhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin-bottom:4px}
+.when{color:var(--ac);font-weight:600;font-size:14px;white-space:nowrap}
+.org{color:var(--mute);margin-bottom:14px}
+ul.pts{margin:0;padding-left:20px}
+ul.pts li{margin:0 0 8px;max-width:75ch}
+ul.pts li::marker{color:var(--ac)}
+
+/* projects */
+.projs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .25s,transform .25s}
+.pc:hover{border-color:#2b5a6a;transform:translateY(-2px)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:13px}
+.dom{background:var(--acSoft);color:var(--ac);padding:4px 10px;border-radius:99px;font-weight:600}
+.dates{color:var(--mute);white-space:nowrap}
+.pc p{margin:0;color:#c9d5e6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.chips li{font-size:13px;padding:5px 11px;border-radius:8px;background:#0c172b;border:1px solid var(--line);color:#c9d5e6}
+.res{margin-top:auto;display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:rgba(45,212,191,.08);border:1px solid rgba(45,212,191,.25);font-weight:600;font-size:15px}
+.res svg{flex:none;width:20px;height:20px;fill:var(--ac);margin-top:2px}
+.rag{border:1px dashed #2b4268;border-radius:12px;padding:14px 12px 10px}
+.rag .lbl{font-size:13px;color:var(--mute);margin:0 0 8px}
+.rag ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rag li{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
+.rag li span{padding:6px 10px;border-radius:8px;background:#0c172b;border:1px solid #2b4268;white-space:nowrap}
+.rag li:last-child span{background:var(--ac);color:#04201c;border-color:var(--ac)}
+.rag li:not(:last-child)::after{content:"→";color:var(--ac);font-weight:700}
+@media(max-width:860px){.projs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.pc{padding:22px}.rag ol{flex-direction:column;align-items:flex-start}.rag li:not(:last-child)::after{content:"↓"}.rag li{flex-direction:column;align-items:flex-start}}
+
+/* skills */
+.sk{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:14px 24px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
+.sk:last-child{border-bottom:0}
+.sk h3{font-size:15px;color:var(--ac);padding-top:6px}
+@media(max-width:620px){.sk{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+/* education + contact */
+.edu{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.box .when{display:block;margin-top:10px}
+@media(max-width:720px){.edu{grid-template-columns:minmax(0,1fr)}}
+.contact{text-align:center}
+.contact h2{margin-bottom:14px}
+.contact p{margin:0 auto 32px;color:var(--mute)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:left}
+.ci{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);min-height:76px}
+.ci:hover{border-color:var(--ac)}
+.ci svg{flex:none;width:22px;height:22px;fill:var(--ac)}
+.ci small{display:block;color:var(--mute);font-size:13px}
+.ci b{font-weight:600;font-size:15px;overflow-wrap:anywhere}
+.copy{margin-top:18px;background:none;border:1px solid var(--line);color:var(--mute);border-radius:8px;min-height:44px;padding:0 16px;font:inherit;font-size:14px;cursor:pointer}
+.copy:hover{color:var(--ink);border-color:var(--ac)}
+@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* fade-in */
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.fade.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Jaipravin<span>.</span></a>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links">☰</button>
+    <div class="links" id="links">
+      <a href="#numbers">Highlights</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hgrid">
+    <div>
+      <div class="who">
+        <!-- PLACEHOLDER: profile photo. Set PHOTO_URL in the script at the bottom of this file
+             (e.g. "photo.jpg" placed next to index.html). Until then, initials are shown. -->
+        <div class="avatar" id="avatar" aria-label="Jaipravin K">JK</div>
+        <div class="loc">Chennai, India<br>Open to Bangalore and Coimbatore</div>
+      </div>
+      <h1>Jaipravin K</h1>
+      <p class="role">Generative AI Engineer | AI Engineer</p>
+      <p class="tag">I build LLM systems people can rely on: RAG, AI agents and the evaluation that keeps them accurate.</p>
+      <div class="ctas">
+        <!-- RESUME: points to resume.pdf next to index.html. To swap, replace that file (keep the name) or change this href. -->
+        <a class="btn pri" href="resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
+          Download Resume</a>
+        <a class="btn sec" href="#contact">Contact Me</a>
+        <a class="icon" href="https://www.linkedin.com/in/jaipravink0501" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <!-- PLACEHOLDER: GitHub. Set GITHUB_URL in the script at the bottom; this icon stays hidden until then. -->
+        <a class="icon" id="gh" href="#" target="_blank" rel="noopener" aria-label="GitHub profile" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2 0 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.2.9 2.3v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+      </div>
+    </div>
+    <figure class="flow" aria-label="How a RAG system turns documents into validated answers">
+      <svg viewBox="0 0 400 300" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".15"/><stop offset="1" stop-color="#2dd4bf" stop-opacity=".9"/></linearGradient>
+          <g id="doc"><rect width="38" height="48" rx="5" fill="#18294a" stroke="#34507c"/><rect x="8" y="12" width="22" height="3" rx="1.5" fill="#5b7bab"/><rect x="8" y="20" width="18" height="3" rx="1.5" fill="#3f5c88"/><rect x="8" y="28" width="22" height="3" rx="1.5" fill="#3f5c88"/></g>
+        </defs>
+        <use href="#doc" x="22" y="40"/><use href="#doc" x="30" y="122"/><use href="#doc" x="22" y="204"/>
+        <path d="M66 64 C130 64 130 150 176 150 M74 146 H176 M66 228 C130 228 130 150 176 150" fill="none" stroke="url(#g1)" stroke-width="2.5"/>
+        <circle cx="210" cy="150" r="34" fill="#0c172b" stroke="#2dd4bf" stroke-width="2"/>
+        <circle cx="198" cy="141" r="5" fill="#2dd4bf"/><circle cx="222" cy="141" r="5" fill="#5eead4"/><circle cx="210" cy="163" r="5" fill="#99f6e4"/>
+        <path d="M198 141 L222 141 L210 163 Z" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity=".7"/>
+        <path d="M244 150 H300" stroke="#2dd4bf" stroke-width="2.5"/><path d="M296 144 L304 150 L296 156" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+        <rect x="310" y="118" width="72" height="64" rx="12" fill="#2dd4bf"/>
+        <path d="M332 150 l9 9 l18 -19" fill="none" stroke="#04201c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="46" y="282" fill="#9db0c9" font-size="13" text-anchor="middle" font-family="Inter,sans-serif">Documents</text>
+        <text x="210" y="208" fill="#9db0c9" font-size="13" text-anchor="middle" font-family="Inter,sans-serif">Retrieval + agents</text>
+        <text x="346" y="208" fill="#9db0c9" font-size="13" text-anchor="middle" font-family="Inter,sans-serif">Answer</text>
+      </svg>
+      <figcaption class="cap">Enterprise documents in, validated answers out.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section id="numbers">
+  <div class="wrap">
+    <h2 class="fade">Key numbers</h2>
+    <div class="stats">
+      <div class="stat fade"><b>45%</b><span>higher query resolution on a healthcare knowledge assistant</span></div>
+      <div class="stat fade"><b>60%</b><span>faster information retrieval on a banking AI copilot</span></div>
+      <div class="stat fade"><b>2</b><span>production GenAI platforms delivered</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap fade">
+    <h2>About</h2>
+    <p style="font-size:18px">Generative AI Engineer with 3+ years building LLM applications, RAG systems and agentic AI workflows for healthcare and banking enterprises. I've delivered 2 production AI platforms on GPT-4, Claude, Azure OpenAI and AWS Bedrock using LangChain, LangGraph and LlamaIndex.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2 class="fade">Experience</h2>
+    <div class="tl">
+      <article class="job fade">
+        <div class="jhead"><h3>Generative AI Developer</h3><span class="when">Aug 2023 – Present</span></div>
+        <div class="org">Mphasis, Chennai</div>
+        <ul class="pts">
+          <li>Delivered 2 enterprise Generative AI platforms across healthcare and banking using GPT-4, Claude, Azure OpenAI and AWS Bedrock</li>
+          <li>Built RAG systems over 4+ enterprise document types: policies, clinical guidelines, KYC records, compliance manuals</li>
+          <li>Designed multi-agent workflows in LangGraph for multi-step query processing and business process automation</li>
+          <li>Built RESTful APIs and microservices with FastAPI, integrating LLM workflows with internal systems</li>
+          <li>Shipped containerized AI services with Docker through CI/CD into production</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="fade">Projects</h2>
+    <div class="projs" id="projs"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="fade">Skills</h2>
+    <div id="skillList" class="fade"></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2 class="fade">Education</h2>
+    <div class="edu">
+      <div class="box fade">
+        <h3>B.E. Electronics and Communication Engineering</h3>
+        <div class="mute" style="margin-top:6px">KSR Rangasamy College of Technology, Tamil Nadu</div>
+        <span class="when">2018 – 2022</span>
+      </div>
+      <div class="box fade">
+        <h3>Languages</h3>
+        <ul class="chips" style="margin-top:14px"><li>English</li><li>Tamil</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap fade">
+    <h2>Let's talk</h2>
+    <p>Based in Chennai, India, and open to Bangalore and Coimbatore.</p>
+    <div class="cgrid">
+      <a class="ci" href="mailto:jaipravin0501@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-7.4 5.6a1 1 0 0 1-1.2 0L4 7.2zM5.6 7l6.4 4.8L18.4 7H5.6z"/></svg>
+        <span><small>Email</small><b>jaipravin0501@gmail.com</b></span></a>
+      <a class="ci" href="tel:+916384703870">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+        <span><small>Phone</small><b>+91 6384703870</b></span></a>
+      <a class="ci" href="https://www.linkedin.com/in/jaipravink0501" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span><small>LinkedIn</small><b>in/jaipravink0501</b></span></a>
+    </div>
+    <button class="copy" id="copy" type="button">Copy email address</button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© <span id="yr">2026</span> Jaipravin K</span><span>Generative AI Engineer · Chennai, India</span></div>
+</footer>
+
+<script>
+{
+  /* ===== EDIT THESE PLACEHOLDERS ===== */
+  const GITHUB_URL = "https://github.com/jaipravin1305";   // e.g. "https://github.com/your-username" (GitHub icon appears once set)
+  const PHOTO_URL  = "";   // e.g. "photo.jpg" next to index.html (replaces the JK initials)
+  /* =================================== */
+
+  if (GITHUB_URL) { const g = document.getElementById('gh'); g.href = GITHUB_URL; g.hidden = false; }
+  if (PHOTO_URL) { const a = document.getElementById('avatar'); a.textContent = ''; const i = new Image(); i.src = PHOTO_URL; i.alt = 'Jaipravin K'; a.appendChild(i); }
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const check = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm4.3 6.3-5.6 5.6-2.9-2.9a1 1 0 1 0-1.4 1.4l3.6 3.6a1 1 0 0 0 1.4 0l6.3-6.3a1 1 0 0 0-1.4-1.4z"/></svg>';
+
+  const projects = [
+    { t: 'Healthcare Knowledge Assistant', d: 'Healthcare & Life Sciences', w: 'Feb 2025 – Present',
+      p: 'End-to-end RAG over medical policies, research papers and clinical guidelines, with agents for retrieval, summarization, answer synthesis and knowledge validation. Claude on AWS Bedrock behind secure FastAPI endpoints. Metadata-aware chunking, LLM evaluation and response quality monitoring.',
+      tech: ['LlamaIndex','ChromaDB','Claude','AWS Bedrock','FastAPI','Python'],
+      r: 'Query resolution up 45%, fewer hallucinations',
+      rag: ['Documents','Chunking','Embeddings','Vector DB','Agents','Validated Answer'] },
+    { t: 'Enterprise Banking AI Copilot', d: 'Banking & Financial Services', w: 'Aug 2023 – Feb 2025',
+      p: 'AI copilot for banking operations with RAG over loan policies, KYC documentation and compliance manuals. LangGraph agents for multi-step financial queries, semantic search with OpenAI embeddings and Pinecone, integrated with internal banking APIs. Evaluation framework for accuracy and retrieval.',
+      tech: ['GPT-4','LangChain','LangGraph','Azure OpenAI','Pinecone','Python'],
+      r: 'Retrieval time down 60%' }
+  ];
+  document.getElementById('projs').innerHTML = projects.map(x => `
+    <article class="pc fade">
+      <div class="meta"><span class="dom">${esc(x.d)}</span><span class="dates">${esc(x.w)}</span></div>
+      <h3>${esc(x.t)}</h3>
+      <p>${esc(x.p)}</p>
+      ${x.rag ? `<div class="rag" aria-label="RAG pipeline"><p class="lbl">RAG pipeline</p><ol>${x.rag.map(s => `<li><span>${esc(s)}</span></li>`).join('')}</ol></div>` : ''}
+      <ul class="chips" aria-label="Tech stack">${x.tech.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
+      <div class="res">${check}<span>${esc(x.r)}</span></div>
+    </article>`).join('');
+
+  const skills = [
+    ['GenAI & LLMs', ['Generative AI','LLMs','Prompt Engineering','RAG','AI Agents','Multi-Agent Systems','LLM Evaluation','Hallucination Reduction']],
+    ['Frameworks', ['LangChain','LangGraph','LlamaIndex','CrewAI','AutoGen','Semantic Kernel']],
+    ['LLM Platforms', ['OpenAI GPT-4','Azure OpenAI','Anthropic Claude','AWS Bedrock']],
+    ['Vector Search', ['Pinecone','FAISS','ChromaDB','Embeddings','Semantic Search','Hybrid Search']],
+    ['Languages & Data', ['Python','SQL','NumPy','Pandas','Scikit-learn','NLP']],
+    ['APIs & Backend', ['FastAPI','REST APIs','Async Python','Microservices']],
+    ['Cloud & DevOps', ['AWS (S3, EC2, Lambda, IAM, Bedrock)','Docker','CI/CD','Git','GitHub','Harness']]
+  ];
+  document.getElementById('skillList').innerHTML = skills.map(([h, l]) =>
+    `<div class="sk"><h3>${esc(h)}</h3><ul class="chips">${l.map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>`).join('');
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const menu = document.getElementById('menu'), links = document.getElementById('links');
+  menu.addEventListener('click', () => { const o = links.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
+  links.addEventListener('click', e => { if (e.target.tagName === 'A') { links.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); } });
+
+  const copyBtn = document.getElementById('copy');
+  copyBtn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('jaipravin0501@gmail.com'); copyBtn.textContent = 'Email copied'; }
+    catch (e) { copyBtn.textContent = 'jaipravin0501@gmail.com'; }
+    setTimeout(() => { copyBtn.textContent = 'Copy email address'; }, 2500);
+  });
+
+  const items = document.querySelectorAll('.fade');
+  if ('IntersectionObserver' in window) {
+    const fadeObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); fadeObs.unobserve(e.target); } }), { threshold: 0.12 });
+    items.forEach(el => fadeObs.observe(el));
+  } else items.forEach(el => el.classList.add('in'));
+
+  const navLinks = [...links.querySelectorAll('a')];
+  const secObs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section').forEach(s => secObs.observe(s));
+}
+</script>
+</body>
+</html>
